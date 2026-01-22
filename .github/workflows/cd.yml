@@ -1,4 +1,4 @@
-name: CD - Deploy to Netlify
+name: CD - Deploy to Netlify 1
 
 on:
   push:
